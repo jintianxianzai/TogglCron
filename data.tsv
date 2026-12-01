@@ -356,44 +356,26 @@ Order	Sentence	Zhongwen	Vocab	T.Vocab	Note	Part of Speech	Important, don't delet
 322	What will they do?	他们会做什么？					!
 323	have	有	have	有	(do) have (almost all the verbs have this hidden do!)		!
 324	I have a book	我有一本书	I have	我有（事实）	I (do) have a book -- the same but used for emphasis!		!
+325	Do I have a book? Yes I do	我有书吗？是的，我有			Notice that the speaker is answering their own question		!
+326	What do I have?	我有什么？					!
 327	you have a book	你有一本书	you have	你有（事实）	you (do) have a book -- the same but used for emphasis!		!
+328	Do you have a book? No you do not	你有书吗？没有，你没有					!
+329	What do you have?	你有什么？					!
 330	he has a book	他有一本书	he has	他有（事实）	he (does) have a book-- the same but used for emphasis!		!
+331	Does he have a book? No he does not	他有书吗？没有，他没有					!
+332	What does he have?	他有什么？					!
 333	she has a book	她有一本书	she has	她有（事实）	she (does) have a book-- the same but used for emphasis!		!
+334	Does she have a book? Yes she does	她有书吗？是的，她有					!
+335	What does she have?	她有什么？					!
 336	it has a book	它有一本书	it has	它有（事实）	it (does) have a book-- the same but used for emphasis!		!
+337	Does it have a book? No it does not	它有一本书吗？不，它没有					!
+338	What does it have?	它有什么？					!
 339	we have a book	我们有一本书	we have	我们有（事实）	we (do) have a book-- the same but used for emphasis!		!
+340	Do we have a book? Yes we do	我们有一本书吗？是的，我们有					!
+341	What do we have?	我们有什么？					!
 342	you have a book	你们有一本书	you have	你们有（事实）	you (do) have a book-- the same but used for emphasis!		!
+343	Do you have a book? No you do not	你有一本书吗？不，你没有					!
+344	What do you have?	你有什么？					!
 345	they have a book	他们有一本书	they have	他们有（事实）	they (do) have a book-- the same but used for emphasis!		!
-	Do I have a book? Yes I do	我有书吗？是的，我有		问是不是			
-	Do you have a book? No you do not	你有书吗？没有，你没有		问是不是			
-	Does he have a book? No he does not	他有书吗？没有，他没有		问是不是			
-	Does she have a book? Yes she does	她有书吗？是的，她有		问是不是			
-	Does it have a book? No it does not	它有一本书吗？不，它没有		问是不是			
-	Do we have a book? Yes we do	我们有一本书吗？是的，我们有		问是不是			
-	Do you have a book? No you do not	你有一本书吗？不，你没有		问是不是			
-	Do they have a book? Yes they do	他们有一本书吗？是的，他们有		问是不是			
-	What do I have?	我有什么？		问什么			
-	What do you have?	你有什么？		问什么			
-	What does he have?	他有什么？		问什么			
-	What does she have?	她有什么？		问什么			
-	What does it have?	它有什么？		问什么			
-	What do we have?	我们有什么？		问什么			
-	What do you have?	你有什么？		问什么			
-	What do they have?	他们有什么？		问什么			
-							
-							
-							
-							
-							
-							
-							
-							
-							
-	I have a book	我有一本书	I have	我有（事实）			
-	Do I have a book? Yes I do	我有书吗？是的，我有					
-	What do I have?	我有什么？					
-	you have a book	你有一本书	you have	你有（事实）			
-	Do you have a book? No you do not	你有书吗？没有，你没有					
-	What do you have?	你有什么？					
-	he has a book	他有一本书	he has	他有（事实）			
-	Does he have a book? No he does not	他有书吗？没有，他没有					
-	What does he have?	他有什么？					
+346	Do they have a book? Yes they do	他们有一本书吗？是的，他们有					!
+347	What do they have?	他们有什么？					!
