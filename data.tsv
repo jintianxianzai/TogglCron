@@ -48,23 +48,23 @@ Order	Sentence	Zhongwen	Vocab	T.Vocab	Note	Part of Speech	Important, don't delet
 46	You are a student	你是一个学生	You are	你是 （事实）		Verb - to be (Present)	!
 47	Who are you?	你是谁？				Verb - to be (Present)	!
 48	Are you a student?	你是一个学生吗？				Verb - to be (Present)	!
-49	He is a student	他是一个学生	He is	他是		Verb - to be (Present)	!
+49	He is a student	他是一个学生	He is	他是（事实）		Verb - to be (Present)	!
 50	Who is he?	他是谁？				Verb - to be (Present)	!
 51	Is he a student?	他是学生吗？				Verb - to be (Present)	!
-52	She is a student	她是学生	She is	她是		Verb - to be (Present)	!
+52	She is a student	她是学生	She is	她是（事实）		Verb - to be (Present)	!
 53	Who is she?	她是谁？				Verb - to be (Present)	!
 54	Is she a student?	她是学生吗？				Verb - to be (Present)	!
-55	It is a book	它是一本书	It is	它是		Verb - to be (Present)	!
+55	It is a book	它是一本书	It is	它是（事实）		Verb - to be (Present)	!
 56	What is it?	它是什么？				Verb - to be (Present)	!
 57	Is it a book?	它是一本书吗？				Verb - to be (Present)	!
 58	It is not a student. It is a book.	它不是学生。它是一本书。				Verb - to be (Present)	!
-59	We are students	我们是学生	We are	我们是		Verb - to be (Present)	!
+59	We are students	我们是学生	We are	我们是（事实）		Verb - to be (Present)	!
 60	Who are we?	我们是谁？				Verb - to be (Present)	!
 61	Are we students?	我们是学生吗？				Verb - to be (Present)	!
-62	You are students	你们是学生	You are	你们是		Verb - to be (Present)	!
+62	You are students	你们是学生	You are	你们是（事实）		Verb - to be (Present)	!
 63	Who are you?	你们是谁？				Verb - to be (Present)	!
 64	Are you students?	你们是学生吗？				Verb - to be (Present)	!
-65	They are students	他们是学生	They are	他们是		Verb - to be (Present)	!
+65	They are students	他们是学生	They are	他们是（事实）		Verb - to be (Present)	!
 66	Who are they?	他们是谁？				Verb - to be (Present)	!
 67	Are they students?	他们是学生吗？				Verb - to be (Present)	!
 68	this is my book	这是我的书	my	我的（某物）		Verb - to be (Present)	!
@@ -282,28 +282,28 @@ Order	Sentence	Zhongwen	Vocab	T.Vocab	Note	Part of Speech	Important, don't delet
 248	What will they be?	他们会是什么？					!
 249	do 	做	do	做	(do) do		!
 250	homework	作业	homework	作业			!
-251	I do homework	我做作业	I do	我做			!
+251	I do homework	我做作业	I do	我做（事实）			!
 252	Do I do homework? No, I do not	我做作业吗？不，我不做					!
 253	What do I do? I do homework	我做什么？我做作业					!
-254	you do homework	你做作业	you do	你做			!
+254	you do homework	你做作业	you do	你做（事实）			!
 255	Do you do homework? Yes, you do	你做作业吗？是的，你做					!
 256	What do you do?	你做什么？					!
-257	he does homework	他做作业	he does	他做			!
+257	he does homework	他做作业	he does	他做（事实）			!
 258	Does he do homework? Yes, he does.	他做作业吗？是的，他做。					!
 259	What does he do?	他做什么？					!
-260	she does homework	她做作业	she does	她做			!
+260	she does homework	她做作业	she does	她做（事实）			!
 261	Does she do homework? No she does not	她做作业吗？不，她不做					!
 262	What does she do?	她做什么？					!
-263	it does homework	它做作业	it does	它做			!
+263	it does homework	它做作业	it does	它做（事实）			!
 264	Does it do homework	它做作业吗？					!
 265	What does it do?	它做什么？					!
-266	we do homework	我们做作业	we do	我们做			!
+266	we do homework	我们做作业	we do	我们做（事实）			!
 267	Do we do homework?	我们做作业吗？					!
 268	What do we do?	我们做什么？					!
-269	you do homework 	你们做作业	you do 	你们做			!
+269	you do homework 	你们做作业	you do 	你们做（事实）			!
 270	Do you do homework?	你做作业吗？					!
 271	What do you do?	你做什么？					!
-272	they do homework	他们做作业	they do	他们做			!
+272	they do homework	他们做作业	they do	（事实）			!
 273	Do they do homework?	他们做作业吗？					!
 274	What do they do?	他们做什么？					!
 275	I did homework	我做了作业	I did	我做（过去）			!
