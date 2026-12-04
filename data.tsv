@@ -1,384 +1,3 @@
-Order	Sentence	Zhongwen	Vocab	T.Vocab	Note	Part of Speech	Important, don't delete
-1	me	我	me	我			!
-2	you	你	you	你			!
-3	him	他	him	他			!
-4	her	她	her	她			!
-5	it	它	it	它	 		!
-6	us	我们	us	我们			!
-7	you	你们	you	你们			!
-8	them	他们	them	他们			!
-9	this	这个	this	这个			!
-10	this book	这本书	book	书			!
-11	this big book	这本大书	big	大			!
-12	that book	那本书	that	那个			!
-13	that small book	那本小书	small	小			!
-14	this is a book	这是一本书	is	是			!
-15	this is not a book	这不是一本书	not	不是			!
-16	What is this? A book	这是什么？一本书	What	什么	“What”：用于询问事物、动作或一般信息。 “？”：出现在句末，表示正在提问。		!
-17	What is that? A book	那是什么？一本书					!
-18	Is this a book? Yes	这是一本书吗？是的	Yes	是			!
-19	Is that a book? No	那是本书吗？不是	No	不是			!
-20	this is a big book	这是一本大书					!
-21	Is this a big book? Yes it is	这是一本大书吗？是的，是					!
-22	this is not a big book	这不是一本大书					!
-23	Is that a big book? No it is not	那是本大书吗？不，不是					!
-24	that is a book	那是一本书					!
-25	Is that a book?	那是本书吗？					!
-26	that is not a book	那不是一本书					!
-27	that is a big book	那是一本大书					!
-28	Is that a big book? Yes it is	那是本大书吗？是的，是					!
-29	that is not a big book	那不是一本大书	 				!
-30	Is that a big book? No it is not	那是本大书吗？不，不是					!
-31	these books	这些书	these	这些	在名词后加“s”表示其数量为复数		!
-32	those books	那些书	those	那些			!
-33	these are books	这些是书	are	是（复数）			!
-34	these are not books	这些不是书					!
-35	these are big books	这些是大书					!
-36	these are not big books	这些不是大书					!
-37	those are books	那些是书					!
-38	those are not books	那些不是书					!
-39	those are big books	那些是大书					!
-40	those are not big books	那些不是大书					!
-41	those are not big books	那些不是大书					!
-42	this is a student	这是一个学生	student	学生			!
-42.0001	be	是	be	是			!
-43	I am a student	我是一个学生	I am	我是		Verb - to be (Present)	!
-44	Who am I?	我是谁？	Who	谁	“Who”：用于询问某人或某事。	Verb - to be (Present)	!
-45	Am I a student?	我是一个学生吗？				Verb - to be (Present)	!
-46	You are a student	你是一个学生	You are	你是 （事实）		Verb - to be (Present)	!
-47	Who are you?	你是谁？				Verb - to be (Present)	!
-48	Are you a student?	你是一个学生吗？				Verb - to be (Present)	!
-49	He is a student	他是一个学生	He is	他是（事实）		Verb - to be (Present)	!
-50	Who is he?	他是谁？				Verb - to be (Present)	!
-51	Is he a student?	他是学生吗？				Verb - to be (Present)	!
-52	She is a student	她是学生	She is	她是（事实）		Verb - to be (Present)	!
-53	Who is she?	她是谁？				Verb - to be (Present)	!
-54	Is she a student?	她是学生吗？				Verb - to be (Present)	!
-55	It is a book	它是一本书	It is	它是（事实）		Verb - to be (Present)	!
-56	What is it?	它是什么？				Verb - to be (Present)	!
-57	Is it a book?	它是一本书吗？				Verb - to be (Present)	!
-58	It is not a student. It is a book.	它不是学生。它是一本书。				Verb - to be (Present)	!
-59	We are students	我们是学生	We are	我们是（事实）		Verb - to be (Present)	!
-60	Who are we?	我们是谁？				Verb - to be (Present)	!
-61	Are we students?	我们是学生吗？				Verb - to be (Present)	!
-62	You are students	你们是学生	You are	你们是（事实）		Verb - to be (Present)	!
-63	Who are you?	你们是谁？				Verb - to be (Present)	!
-64	Are you students?	你们是学生吗？				Verb - to be (Present)	!
-65	They are students	他们是学生	They are	他们是（事实）		Verb - to be (Present)	!
-66	Who are they?	他们是谁？				Verb - to be (Present)	!
-67	Are they students?	他们是学生吗？				Verb - to be (Present)	!
-68	this is my book	这是我的书	my	我的（某物）		Verb - to be (Present)	!
-69	Is this my book? Yes it its	这是我的书吗？是的，是				Verb - to be (Present)	!
-70	That is not my book	那不是我的书				Verb - to be (Present)	!
-71	Is that my book? No it is not	那是我的书吗？不，不是				Verb - to be (Present)	!
-72	These are my books	这些是我的书				Verb - to be (Present)	!
-73	Are these my books? Yes they are	这些是我的书吗？是的，是				Verb - to be (Present)	!
-74	Those are not my books	那些不是我的书				Verb - to be (Present)	!
-75	Are those my books? No they aren't	那些是我的书吗？不，不是				Verb - to be (Present)	!
-76	This is mine	这是我的	mine	我的		Verb - to be (Present)	!
-77	Is this mine? Yes it is	这是我的吗？是的，是我的				Verb - to be (Present)	!
-78	That is not mine	那不是我的				Verb - to be (Present)	!
-79	Is that mine? No it isn't	那是我的吗？不，不是				Verb - to be (Present)	!
-80	These are mine	这些是我的				Verb - to be (Present)	!
-81	Are these mine? Yes they are	这些是我的吗？是的，是我的				Verb - to be (Present)	!
-82	Those are not mine	那些不是我的				Verb - to be (Present)	!
-83	Are those mine? No they are not	那些是我的吗？不，不是				Verb - to be (Present)	!
-84	this is your book	这是你的书	your	你的（某物）		Verb - to be (Present)	!
-85	Is this your book? Yes it its	这是你的书吗？是的，是你的				Verb - to be (Present)	!
-86	That is not your book	那不是你的书				Verb - to be (Present)	!
-87	Is that your book? No it is not	那是你的书吗？不，不是				Verb - to be (Present)	!
-88	These are your books	这些是你的书				Verb - to be (Present)	!
-89	Are these your books? Yes they are	这些是你的书吗？是的，是你的				Verb - to be (Present)	!
-90	Those are not your books	那些不是你的书				Verb - to be (Present)	!
-91	Are those your books? No they aren't	那些是你的书吗？不，不是				Verb - to be (Present)	!
-92	This is yours	这是你的	yours	你的		Verb - to be (Present)	!
-93	Is this yours? Yes it is	这是你的吗？是的，是你的				Verb - to be (Present)	!
-94	That is not yours	那不是你的				Verb - to be (Present)	!
-95	Is that yours? No it isn't	那是你的吗？不，不是				Verb - to be (Present)	!
-96	These are yours	这些是你的				Verb - to be (Present)	!
-97	Are these yours? Yes they are	这些是你的吗？是的，是你的				Verb - to be (Present)	!
-98	Those are not yours	那些不是你的				Verb - to be (Present)	!
-99	Are those yours? No they are not	那些是你的吗？不，不是				Verb - to be (Present)	!
-100	this is his book	这是他的书	his	他的（某物）		Verb - to be (Present)	!
-101	Is this his book? Yes it its	这是他的书吗？是的，是他的				Verb - to be (Present)	!
-102	That is not his book	那不是他的书				Verb - to be (Present)	!
-103	Is that his book? No it is not	那是他的书吗？不，不是				Verb - to be (Present)	!
-104	These are his books	这些是他的书				Verb - to be (Present)	!
-105	Are these his books? Yes they are	这些是他的书吗？是的，是他的				Verb - to be (Present)	!
-106	Those are not his books	那些不是他的书				Verb - to be (Present)	!
-107	Are those his books? No they aren't	那些是他的书吗？不，不是				Verb - to be (Present)	!
-108	This is his	这是他的	his	他的		Verb - to be (Present)	!
-109	Is this his? Yes it is	这是他的吗？是的，是他的				Verb - to be (Present)	!
-110	That is not his	那不是他的				Verb - to be (Present)	!
-111	Is that his? No it isn't	那是他的吗？不，不是				Verb - to be (Present)	!
-112	These are his	这些是他的				Verb - to be (Present)	!
-113	Are these his? Yes they are	这些是他的吗？是的，是他的				Verb - to be (Present)	!
-114	Those are not his	那些不是他的				Verb - to be (Present)	!
-115	Are those his? No they are not	那些是他的吗？不，不是				Verb - to be (Present)	!
-116	this is her book	这是她的书	her	她的（某物）		Verb - to be (Present)	!
-117	Is this her book? Yes it its	这是她的书吗？是的，是她的				Verb - to be (Present)	!
-118	That is not her book	那不是她的书				Verb - to be (Present)	!
-119	Is that her book? No it is not	那是她的书吗？不，不是				Verb - to be (Present)	!
-120	These are her books	这些是她的书				Verb - to be (Present)	!
-121	Are these her books? Yes they are	这些是她的书吗？是的，是她的				Verb - to be (Present)	!
-122	Those are not her books	那些不是她的书				Verb - to be (Present)	!
-123	Are those her books? No they aren't	那些是她的书吗？不，不是				Verb - to be (Present)	!
-124	This is hers	这是她的	hers	她的		Verb - to be (Present)	!
-125	Is this hers? Yes it is	这是她的吗？是的，是她的				Verb - to be (Present)	!
-126	That is not hers	那不是她的				Verb - to be (Present)	!
-127	Is that hers? No it isn't	那是她的吗？不，不是				Verb - to be (Present)	!
-128	These are hers	这些是她的				Verb - to be (Present)	!
-129	Are these hers? Yes they are	这些是她的吗？是的，是她的				Verb - to be (Present)	!
-130	Those are not hers	那些不是她的				Verb - to be (Present)	!
-131	Are those hers? No they are not	那些是她的吗？不，不是				Verb - to be (Present)	!
-132	this is its book	这是它的书	its	它的（某物）	注：its 没有所有格形式。不能说“this is its”，只能说“this is its（某物）”。	Verb - to be (Present)	!
-133	Is this its book? Yes it its	这是它的书吗？是的，是它的				Verb - to be (Present)	!
-134	That is not its book	那不是它的书				Verb - to be (Present)	!
-135	Is that its book? No it is not	那是它的书吗？不，不是				Verb - to be (Present)	!
-136	These are its books	这些是它的书				Verb - to be (Present)	!
-137	Are these its books? Yes they are	这些是它的书吗？是的，是它的				Verb - to be (Present)	!
-138	Those are not its books	那些不是它的书				Verb - to be (Present)	!
-139	Are those its books? No they aren't	那些是它的书吗？不，不是				Verb - to be (Present)	!
-140	this is our book	这是我们的书	our	我们的（某物）		Verb - to be (Present)	!
-141	Is this our book? Yes it its	这是我们的书吗？是的，是我们的				Verb - to be (Present)	!
-142	That is not our book	那不是我们的书				Verb - to be (Present)	!
-143	Is that our book? No it is not	那是我们的书吗？不，不是				Verb - to be (Present)	!
-144	These are our books	这些是我们的书				Verb - to be (Present)	!
-145	Are these our books? Yes they are	这些是我们的书吗？是的，是我们的				Verb - to be (Present)	!
-146	Those are not our books	那些不是我们的书				Verb - to be (Present)	!
-147	Are those our books? No they aren't	那些是我们的书吗？不，不是				Verb - to be (Present)	!
-148	This is ours	这是我们的	ours	我们的		Verb - to be (Present)	!
-149	Is this ours? Yes it is	这是我们的吗？是的，是我们的				Verb - to be (Present)	!
-150	That is not ours	那不是我们的				Verb - to be (Present)	!
-151	Is that ours? No it isn't	那是我们的吗？不，不是				Verb - to be (Present)	!
-152	These are ours	这些是我们的				Verb - to be (Present)	!
-153	Are these ours? Yes they are	这些是我们的吗？是的，是				Verb - to be (Present)	!
-154	Those are not ours	那些不是我们的				Verb - to be (Present)	!
-155	Are those ours? No they are not	那些是我们的吗？不，不是				Verb - to be (Present)	!
-156	this is your book	这是你们的书	your	你们的（某物）		Verb - to be (Present)	!
-157	Is this your book? Yes it its	这是你们的书吗？是的，是				Verb - to be (Present)	!
-158	That is not your book	那不是你们的书				Verb - to be (Present)	!
-159	Is that your book? No it is not	那是你们的书吗？不，不是				Verb - to be (Present)	!
-160	These are your books	这些是你们的书				Verb - to be (Present)	!
-161	Are these your books? Yes they are	这些是你们的书吗？是的，是				Verb - to be (Present)	!
-162	Those are not your books	那些不是你们的书				Verb - to be (Present)	!
-163	Are those your books? No they are not	那些是你们的书吗？不，不是				Verb - to be (Present)	!
-164	This is yours	这是你们的	yours	你们的		Verb - to be (Present)	!
-165	Is this yours? Yes it is ours	这是你们的吗？是的，是你们的				Verb - to be (Present)	!
-166	That is not yours	那不是你们的				Verb - to be (Present)	!
-167	Is that yours? No it is not	那是你们的吗？不，不是				Verb - to be (Present)	!
-168	These are yours	这些是你们的				Verb - to be (Present)	!
-169	Are these yours? Yes they are	这些是你们的吗？是的，是你们的				Verb - to be (Present)	!
-170	Those are not yours	那些不是你们的				Verb - to be (Present)	!
-171	Are those yours? No they are not	那些是你们的吗？不，不是				Verb - to be (Present)	!
-172	this is their book	这是他们的书	their	他们的（某物）		Verb - to be (Present)	!
-173	Is this their book? Yes it its	这是他们的书吗？是的，是他们的				Verb - to be (Present)	!
-174	That is not their book	那不是他们的书				Verb - to be (Present)	!
-175	Is that their book? No it is not	那是他们的书吗？不，不是				Verb - to be (Present)	!
-176	These are their books	这些是他们的书				Verb - to be (Present)	!
-177	Are these their books? Yes they are	这些是他们的书吗？是的，是他们的				Verb - to be (Present)	!
-178	Those are not their books	那些不是他们的书				Verb - to be (Present)	!
-179	Are those their books? No they aren't	那些是他们的书吗？不，不是				Verb - to be (Present)	!
-180	This is theirs	这是他们的	theirs	他们的		Verb - to be (Present)	!
-181	Is this theirs? Yes it is	这是他们的吗？是的，是他们的				Verb - to be (Present)	!
-182	That is not theirs	那不是他们的				Verb - to be (Present)	!
-183	Is that theirs? No it isn't	那是他们的吗？不，不是				Verb - to be (Present)	!
-184	These are theirs	这些是他们的				Verb - to be (Present)	!
-185	Are these theirs? Yes they are	这些是他们的吗？是的，是他们的				Verb - to be (Present)	!
-186	Those are not theirs	那些不是他们的				Verb - to be (Present)	!
-187	Are those theirs? No they are not	那些是他们的吗？不，不是				Verb - to be (Present)	!
-188	Which book is mine?	哪本书是我的？	Which	哪		Verb - to be (Present)	!
-189	Which book is yours? This one	哪本书是你的？这一本	one	一		Verb - to be (Present)	!
-190	Which books are ours? These ones	哪些书是我们的？这些				Verb - to be (Present)	!
-190.0001	big	大					!
-190.0002	bigger	更大	...er	更			!
-190.0003	the biggest	最大	...est	最			!
-190.0004	small	小					!
-190.0005	smaller	更小					!
-190.0006	the smallest	最小					!
-190.0007	fast	快	fast	快			!
-190.0008	faster	更快					!
-190.0009	the fastest	最快					!
-190.001	beautiful	美	beautiful	美丽			!
-190.0011	more beautiful	更美	more	更			!
-190.0012	the most beautiful	最美	most	最			!
-190.0013	handsome	帅	handsome	帅			!
-190.0014	more handsome 	更帅					!
-190.0015	the most handsome	最帅					!
-190.0016	expensive	贵					!
-190.0017	more expensive	更贵					!
-190.0018	the most expensive	最贵					!
-191	This book is big	这本书很大				Adjectives - Compartatives and Superatives	!
-192	This book is bigger	这本书更大				Adjectives - Compartatives and Superatives	!
-193	This book is bigger than that book	这本书比那本书大	than			Adjectives - Compartatives and Superatives	!
-194	This book is the biggest	这本书最大				Adjectives - Compartatives and Superatives	!
-195	This book is as big as mine	这本书和我的一样大	as ... as			Adjectives - Compartatives and Superatives	!
-196	This book is not as big as mine	这本书不如我的大				Adjectives - Compartatives and Superatives	!
-197	This student is tall	这个学生很高				Adjectives - Compartatives and Superatives	!
-198	This student is taller	这个学生更高				Adjectives - Compartatives and Superatives	!
-199	Who is the tallest student?	谁是最高的学生？				Adjectives - Compartatives and Superatives	!
-200	This student is the tallest	这个学生最高				Adjectives - Compartatives and Superatives	!
-201	This student is taller than that student	这个学生比那个学生高				Adjectives - Compartatives and Superatives	!
-202	This student is not as tall as that student	这个学生不如那个学生高				Adjectives - Compartatives and Superatives	!
-203	You are not as tall as me	你不如我高				Adjectives - Compartatives and Superatives	!
-204	Are you taller than me?	你比我高吗？				Adjectives - Compartatives and Superatives	!
-205	This book is expensive	这本书很贵				Adjectives - Compartatives and Superatives	!
-206	That book is more expensive	那本书更贵				Adjectives - Compartatives and Superatives	!
-207	This book is more expensive than that book	这本书比那本书贵				Adjectives - Compartatives and Superatives	!
-208	This is the most expensive book	这是最贵的书				Adjectives - Compartatives and Superatives	!
-209	This book is cheap	这本书很便宜				Adjectives - Compartatives and Superatives	!
-210	That book is cheaper than that book	那本书比那本书便宜	That book is not cheaper than that book			Adjectives - Compartatives and Superatives	!
-211	That book is the cheapest	那本书是最便宜的				Adjectives - Compartatives and Superatives	!
-212	Which book is cheaper? This one or that one	哪本书更便宜？这本还是那本				Adjectives - Compartatives and Superatives	!
-213	This book is not as cheap as that book	这本书没有那本书便宜				Adjectives - Compartatives and Superatives	!
-214	I am fast	我跑得快				Adjectives - Compartatives and Superatives	!
-215	I am faster	我跑得更快				Adjectives - Compartatives and Superatives	!
-216	I am faster than you	我比你跑得快				Adjectives - Compartatives and Superatives	!
-217	Are you faster than me?	你比我跑得快吗？				Adjectives - Compartatives and Superatives	!
-218	You are not as fast as me	你没有我跑得快				Adjectives - Compartatives and Superatives	!
-219	Who is faster? Lucas or Qiqi	谁跑得更快？卢卡斯还是柒柒				Adjectives - Compartatives and Superatives	!
-220	Lucas is faster than Qiqi	卢卡斯比柒柒跑得快				Adjectives - Compartatives and Superatives	!
-221	This student is slow	这个学生跑得慢	slow	慢		Adjectives - Compartatives and Superatives	!
-222	This student is slower	这个学生跑得更慢				Adjectives - Compartatives and Superatives	!
-223	Qiqi is slower than Lucas	柒柒比卢卡斯跑得更慢				Adjectives - Compartatives and Superatives	!
-224	I am beautiful	我很美				Adjectives - Compartatives and Superatives	!
-225	She is more beautiful	他更美				Adjectives - Compartatives and Superatives	!
-226	Who is the most beautiful?	谁最美？				Adjectives - Compartatives and Superatives	!
-227	He is more handsome than me	他比我更帅				Adjectives - Compartatives and Superatives	!
-228	He is the most handsome	他最帅				Adjectives - Compartatives and Superatives	!
-229	Anthony is slower than Qiqi	安东尼比柒柒跑得更慢				Adjectives - Compartatives and Superatives	!
-230	Lucas is slow. Qiqi is slower. Anthony is the slowest	卢卡斯动作慢。柒柒动作更慢。安东尼动作最慢				Adjectives - Compartatives and Superatives	!
-231	I was a student	我以前是个学生	I was	我是（过去）		Verb - to be (Past)	!
-232	you were a student	你以前是个学生	you were	你是（过去）		Verb - to be (Past)	!
-233	he was a student	他以前是个学生	he was	他是（过去）		Verb - to be (Past)	!
-234	she was a student	她以前是个学生	she was	她是（过去）		Verb - to be (Past)	!
-235	it was not a student	它以前不是个学生	it was	它是（过去）		Verb - to be (Past)	!
-236	we were students	我们以前是学生	we were	我们是（过去）		Verb - to be (Past)	!
-237	you were students	你们以前是学生	you were	你们是（过去）		Verb - to be (Past)	!
-238	they were students	他们以前是学生	they were	他们是（过去）		Verb - to be (Past)	!
-239	I will be a student	我将来会是个学生	I will be	我会是（将来）		Verb - to be (Future)	!
-239.0001	Will I be a student? Yes, I will	我会成为学生吗？是的，我会					!
-239.0002	What will I be?	我将来会是什么？					!
-240	you will be a student	你将来会是学生	you will be	你会是（将来）		Verb - to be (Future)	!
-240.0001	Will you be a student? Yes, you will	你将来会是学生吗？是的，你会					!
-240.0002	What will you be?	你将来会是什么？					!
-241	he will be a student	他将来会是学生	he will be	他会是（将来）		Verb - to be (Future)	!
-241.0001	Will he be a student? Yes, he will	他将来会是学生吗？是的，他会					!
-241.0002	What will he be?	他将来会是什么？					!
-242	she will be a student	她将来会是学生	she will be	她会是（将来）		Verb - to be (Future)	!
-242.0001	Will she be a student? Yes, she will	她将来会是学生吗？是的，她会					!
-242.0002	What will she be?	她将来会是什么？					!
-243	it will not be a student	它不会是学生	it will be	它会是（将来）		Verb - to be (Future)	!
-243.0001	Will it be a student? No, it will not	它会是学生吗？不，它不会					!
-243.0002	What will she be?	她会是什么？					!
-244	we will be students	我们会是学生	we will be	我们会是（将来）		Verb - to be (Future)	!
-244.0001	Will we be students? Yes, we will be	我们会是学生吗？是的，我们会是					!
-244.0002	What will we be?	我们会是什么？					!
-245	you will be students	你们会是学生	you will be	你们会是（将来）		Verb - to be (Future)	!
-245.0001	Will you be students? No, you will not be	你们会是学生吗？不，你们不会是					!
-245.0002	What will you be?	你们会是什么？					!
-246	they will be students	他们会是学生	they will be	他们会是（将来）		Verb - to be (Future)	!
-247	Will they be students. Yes, they will be	他们会是学生吗？是的，他们会是					!
-248	What will they be?	他们会是什么？					!
-249	do 	做	do	做	(do) do		!
-250	homework	作业	homework	作业			!
-251	I do homework	我做作业	I do	我做（事实）			!
-252	Do I do homework? No, I do not	我做作业吗？不，我不做					!
-253	What do I do? I do homework	我做什么？我做作业					!
-254	you do homework	你做作业	you do	你做（事实）			!
-255	Do you do homework? Yes, you do	你做作业吗？是的，你做					!
-256	What do you do?	你做什么？					!
-257	he does homework	他做作业	he does	他做（事实）			!
-258	Does he do homework? Yes, he does.	他做作业吗？是的，他做。					!
-259	What does he do?	他做什么？					!
-260	she does homework	她做作业	she does	她做（事实）			!
-261	Does she do homework? No she does not	她做作业吗？不，她不做					!
-262	What does she do?	她做什么？					!
-263	it does homework	它做作业	it does	它做（事实）			!
-264	Does it do homework	它做作业吗？					!
-265	What does it do?	它做什么？					!
-266	we do homework	我们做作业	we do	我们做（事实）			!
-267	Do we do homework?	我们做作业吗？					!
-268	What do we do?	我们做什么？					!
-269	you do homework 	你们做作业	you do 	你们做（事实）			!
-270	Do you do homework?	你做作业吗？					!
-271	What do you do?	你做什么？					!
-272	they do homework	他们做作业	they do	他们做 （事实			!
-273	Do they do homework?	他们做作业吗？					!
-274	What do they do?	他们做什么？					!
-275	I did homework	我做了作业	I did	我做（过去）			!
-276	Did I do homework? Yes I did	我做作业了吗？是的，我做了					!
-277	What did I do?	我做了什么？					!
-278	you did homework	你做了作业	you did	你做（过去）			!
-279	Did you do homework? No, you did not	你做作业了吗？没有，你没做					!
-280	What did you do?	你做了什么？					!
-281	he did homework	他做了作业	he did	他做（过去）			!
-282	Did he do homework? Yes, he did	他做作业了吗？是的，他做了					!
-283	What did he do?	他做了什么？					!
-284	she did homework	她做了作业	she did	她做（过去）			!
-285	Did she do homework? No she did not	她做作业了吗？没有，她没做					!
-286	What did she do?	她做了什么？					!
-287	it did homework	它做了作业	it did	它做（过去）			!
-288	Did it do homework? No it did not	它做作业了吗？没有，它没有					!
-289	What did it do?	它做了什么？					!
-290	we did homework	我们做了作业	we did	我们做（过去）			!
-291	Did we do homework? Yes we did	我们做作业了吗？是的，我们做了					!
-292	What did we do?	我们做了什么？					!
-293	you did homework	你做了作业	you did	你们做（过去）			!
-294	Did you do homework? Yes, you did	你做作业了吗？是的，你做了					!
-295	What did you do?	你做了什么？					!
-296	they did homework	他们做了作业	they did	他们做（过去）			!
-297	Did they do homework? Yes, they did	他们做作业了吗？是的，他们做了					!
-298	What did they do?	他们做了什么？					!
-299	I will do homework	我会做作业	I will do	我会做（将来）			!
-300	Will I do homework? Yes, I will	我会做作业吗？是的，我会做					!
-301	What will I do?	我会做什么？					!
-302	you will do homework	你会做作业	you will do	你会做（将来）			!
-303	Will you do homework? No you will not	你会做作业吗？不，你不会做					!
-304	What did you do?	你做了什么？					!
-305	he will do homework	他会做作业	he will do	他会做（将来）			!
-306	Will he do homework? Yes, he will	他会做作业吗？是的，他会做					!
-307	What will he do?	他会做什么？					!
-308	she will do homework	她会做作业	she will do	她会做（将来）			!
-309	Will she do homework? No she won't	她会做作业吗？不，她不会做			you can also say won't in place of will not		!
-310	What will she do?	她会做什么？					!
-311	it will do homework	它会做作业	it will do	它会做（将来）			!
-312	Will it do homework? No it won't	它会做作业吗？不，它不会					!
-313	What will it do?	它会做什么？					!
-314	we will do homework	我们会做作业	we will do	我们会做（将来）			!
-315	Will we do homework? Yes we will	我们会做作业吗？是的，我们会					!
-316	What will it do?	它会做什么？					!
-317	you will do homework	你们会做作业	you will do	你们会（将来）			!
-318	Will you do homework? No you will not	你会做作业吗？不，你不会					!
-319	What will you do?	你会做什么？					!
-320	they will do homework	他们会做作业	they will do	他们会做（将来）			!
-321	Will they do homework? Yes, they will	他们会做作业吗？是的，他们会					!
-322	What will they do?	他们会做什么？					!
-323	have	有	have	有	(do) have (almost all the verbs have this hidden do!)		!
-324	I have a book	我有一本书	I have	我有（事实）	I (do) have a book -- the same but used for emphasis!		!
-325	Do I have a book? Yes I do	我有书吗？是的，我有			Notice that the speaker is answering their own question		!
-326	What do I have?	我有什么？					!
-327	you have a book	你有一本书	you have	你有（事实）	you (do) have a book -- the same but used for emphasis!		!
-328	Do you have a book? No you do not	你有书吗？没有，你没有					!
-329	What do you have?	你有什么？					!
-330	he has a book	他有一本书	he has	他有（事实）	he (does) have a book-- the same but used for emphasis!		!
-331	Does he have a book? No he does not	他有书吗？没有，他没有					!
-332	What does he have?	他有什么？					!
-333	she has a book	她有一本书	she has	她有（事实）	she (does) have a book-- the same but used for emphasis!		!
-334	Does she have a book? Yes she does	她有书吗？是的，她有					!
-335	What does she have?	她有什么？					!
-336	it has a book	它有一本书	it has	它有（事实）	it (does) have a book-- the same but used for emphasis!		!
-337	Does it have a book? No it does not	它有一本书吗？不，它没有					!
-338	What does it have?	它有什么？					!
-339	we have a book	我们有一本书	we have	我们有（事实）	we (do) have a book-- the same but used for emphasis!		!
-340	Do we have a book? Yes we do	我们有一本书吗？是的，我们有					!
-341	What do we have?	我们有什么？					!
-342	you have a book	你们有一本书	you have	你们有（事实）	you (do) have a book-- the same but used for emphasis!		!
-343	Do you have a book? No you do not	你有一本书吗？不，你没有					!
-344	What do you have?	你有什么？					!
-345	they have a book	他们有一本书	they have	他们有（事实）	they (do) have a book-- the same but used for emphasis!		!
-346	Do they have a book? Yes they do	他们有一本书吗？是的，他们有					!
-347	What do they have?	他们有什么？					!
 348	I live in China	我住在中国					!
 349	You live in China 	你住在中国					!
 350	He lives in China	他住在中国					!
@@ -411,3 +30,98 @@ Order	Sentence	Zhongwen	Vocab	T.Vocab	Note	Part of Speech	Important, don't delet
 377	We have been living in China for 20 years	我们在中国住了二十年了					!
 378	You have been living in China for 20 years 	你们在中国住了二十年了					!
 379	They have been living in China for 20 years	他们在中国住了二十年了					!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
+							!
