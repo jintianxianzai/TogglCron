@@ -1,52 +1,52 @@
 1	My keys are lost						!
-45	I have lost my keys						!
-48	Have you lost your keys?						!
-2	I think I'm lost						!
-49	Are you lost?						!
-3	He is lost						!
-4	This is my favorite toy						!
-5	My favorite toy is a dinosaur						!
-6	I am scared						!
-7	Are you scared?						!
-8	Don't be scared						!
-9	He is scaring me						!
-10	He likes to scare me						!
-11	Homework scares me						!
-12	He scares me						!
-13	He likes to scare me with cockroaches						!
-14	I am scared of cockroaches						!
-15	Are you scared of cockroaches?						!
-16	Cockroaches are scary						!
-17	Cockroaches are too scary						!
-18	It's dinner time						
-19	Lucas and Qiqi sit next to each other						!
-20	Sit next to your friend						!
-21	Lucas likes to sit next to Tony						!
-22	I beg your pardon?						
-23	Good night						!
-24	It's time for bed						!
-25	Go to bed						!
-26	I should go to bed						!
-27	Cola is my favourite drink						!
-28	Throw the ball						!
-29	Catch the ball						!
-30	Throw the ball to me						!
-31	The ball is falling down						!
-32	I'm going to the toilet						!
-33	I'm going to bed						!
-34	I'm going to throw the ball						!
-35	I'm going to throw the ball, catch it						!
-36	My favourite game is draughts						!
-37	I win!						!
-38	Who won?						!
-39	Did you win the game?						!
-40	Well done						!
-41	Goodluck						!
-42	Better luck next time						!
-43	What's the matter?						!
-44	What's the matter with you?						!
-46	This is my book						!
-47	This book is for me						!
+2	I have lost my keys						!
+3	Have you lost your keys?						!
+4	I think I'm lost						!
+5	Are you lost?						!
+6	He is lost						!
+7	This is my favorite toy						!
+8	My favorite toy is a dinosaur						!
+9	I am scared						!
+10	Are you scared?						!
+11	Don't be scared						!
+12	He is scaring me						!
+13	He likes to scare me						!
+14	Homework scares me						!
+15	He scares me						!
+16	He likes to scare me with cockroaches						!
+17	I am scared of cockroaches						!
+18	Are you scared of cockroaches?						!
+19	Cockroaches are scary						!
+20	Cockroaches are too scary						!
+21	It's dinner time						
+22	Lucas and Qiqi sit next to each other						!
+23	Sit next to your friend						!
+24	Lucas likes to sit next to Tony						!
+25	I beg your pardon?						
+26	Good night						!
+27	It's time for bed						!
+28	Go to bed						!
+29	I should go to bed						!
+30	Cola is my favorite drink						!
+31	Throw the ball						!
+32	Catch the ball						!
+33	Throw the ball to me						!
+34	The ball is falling down						!
+35	I'm going to the toilet						!
+36	I'm going to bed						!
+37	I'm going to throw the ball						!
+38	I'm going to throw the ball, catch it						!
+39	My favorite game is draughts						!
+40	I win!						!
+41	Who won?						!
+42	Did you win the game?						!
+43	Well done						!
+44	Goodluck						!
+45	Better luck next time						!
+46	What's the matter?						!
+47	What's the matter with you?						!
+48	This is my book						!
+49	This book is for me						!
 50	What is this?						!
 51	What is that?						!
 52	What is a baloon?						!
@@ -66,60 +66,64 @@
 66	Do you have a question?						!
 67	Feel free to ask questions						!
 68	English is very simple						!
-	English is very easy						
-71	A book						!
-	Some books						
-69	Ask me a simple question						!
-70	Ask me some simple questions						!
-	Where am I?						
-	Where are they?						
-	Where is he?						
-	I know where it is						
-	I don't know where he is						
-	Try and guess my age						
-	It might be outside						
-	My keys might be in the office						
-	I always drink coffee in the morning						
-	They always fight						
-	He is not with me						
-	My phone is always with me						
-	The keys are in the bucket						
-	The keys are not in the room						
-	Let's try 						
-	Let's try this one						
-	Let's try again						
-	English is very hard to learn						
-	My keys aren't anywhere						
-	We can go to Paris						
-	We can go anywhere you want						
-	Throw the ball in the air						
-	Catch the ball when it falls						
-	I love to drink water						
-	I do love to drink water						
-	I wonder what she looks like						
-	I wonder where it is						
-	I wonder how it looks						
-	I wonder where he is hiding						
-	you are too tall						
-	the clothes are small						
-	the clothes are just a bit too small						
-	what did he do this time?						
-	Here I am!						
-	There he is!						
-	Here we are!						
-	I came here first						
-	I saw him first						
-	Well done Cola. You are a very good dog						
-	You are a really good man						
-	You are a very good man						
-	You really are a very good man						
-	I'm back 						
-	I'm back home						
-	Guess whose back						
-	I can't wait to be back						
-	I am so happy						
-	You are so happy						
-	I am so happy to be back						
-	I am so happy to have you back again						
-	This is a good idea						
-	This isn't a good idea						
+69	English is very easy						
+70	A book						!
+71	Some books						
+72	Ask me a simple question						!
+73	Ask me some simple questions						!
+74	Where am I?						
+75	Where are they?						
+76	Where is he?						
+77	I know where it is						
+78	I don't know where he is						
+79	Try and guess my age						
+80	It might be outside						
+81	My keys might be in the office						
+82	I always drink coffee in the morning						
+83	They always fight						
+84	He is not with me						
+85	My phone is always with me						
+86	The keys are in the bucket						
+87	The keys are not in the room						
+88	Let's try 						
+89	Let's try this one						
+90	Let's try again						
+91	English is very hard to learn						
+92	My keys aren't anywhere						
+93	We can go to Paris						
+94	We can go anywhere you want						
+95	Throw the ball in the air						
+96	Catch the ball when it falls						
+97	I love to drink water						
+98	I do love to drink water						
+99	I wonder what she looks like						
+100	I wonder where it is						
+101	I wonder what it looks liike						
+	I wonder what it tastes like						
+102	I wonder where he is hiding						
+103	you are too tall						
+104	the clothes are small						
+105	the clothes are just a bit too small						
+106	what did he do this time?						
+107	Here I am!						
+108	There he is!						
+109	Here we are!						
+110	I came here first						
+111	I saw him first						
+112	Well done Cola. You are a very good dog						
+113	You are a really good man						
+114	You are a very good man						
+115	You really are a very good man						
+116	I'm back 						
+117	I'm back home						
+118	Guess whose back						
+119	I can't wait to be back						
+120	I am so happy						
+121	You are so happy						
+122	I am so happy to be back						
+123	I am so happy to have you back again						
+124	This is a good idea						
+125	This isn't a good idea						
+126	It is a good idea to study before exams						
+127	It isn't a good idea to drink before driving						
+128	the stone is near the tree						
