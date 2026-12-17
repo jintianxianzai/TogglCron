@@ -1,552 +1,132 @@
-Order	Sentence	Zhongwen	Vocab	T.Vocab	Note	Part of Speech	Important, don't delete
-Lesson	English	Hanzi					!
-1-1	Me	我					!
-1-2	Friend	朋友					!
-1-3	My friend	我的朋友					!
-1-4	You	你					!
-1-5	Your friend	你的朋友					!
-1-6	My friend's friend	我的朋友的朋友					!
-1-7	You are my friend	你是我的朋友					!
-1-8	I am your friend	我是你的朋友					!
-1-9	Your friend is my friend	你的朋友是我的朋友					!
-1-10	My friend is your friend	我的朋友是你的朋友					!
-1-11	This is my friend	这是我的朋友					!
-1-12	This is mine	这是我的					!
-1-13	This is yours	这是你的					!
-1-14	This is my friend's	这是我的朋友的					!
-1-15	This is you	这是你					!
-1-16	No	不					!
-1-17	You are not my friend	你不是我的朋友					!
-1-18	This isn't yours	这不是你的					!
-1-19	Your friend isn't my friend	你的朋友不是我的朋友					!
-1-20	That is mine	那是我的					!
-1-21	This is mine, that is yours	这是我的，那是你的					!
-1-22	That isn't your friend	那不是你的朋友					!
-1-23	No, I'm not	不，我不是					!
-1-24	You are not me	你不是我					!
-1-25	That isn't mine, that's my friend's	那不是我的，那是我的朋友的					!
-2-1	Is that your friend?	那是你的朋友吗？					!
-2-2	Is this mine?	这是我的吗？					!
-2-3	We are friends	我们是朋友					!
-2-4	You (pl.) are not my friends	你们不是我的朋友					!
-2-5	This is ours	这是我们的					!
-2-6	That isn't yours (pl.)	那不是你们的					!
-2-7	Is this yours?	这是你们的吗？					!
-2-8	This (one) is mine	这个是我的					!
-2-9	This friend	这个朋友					!
-2-10	No, not that one	不，不是那个					!
-2-11	That friend	那个朋友					!
-2-12	This (one) isn't yours, that (one) is yours	这个不是你们的，那个是你们的					!
-2-13	This is a cup	这是杯子					!
-2-14	This cup is mine	这个杯子是我的					!
-2-15	Isn't that cup yours?	那个杯子不是你的吗？					!
-2-16	Aren't we friends?	我们不是朋友吗？					!
-2-17	Who are you?	你是谁？					!
-2-18	Who is your friend?	你的朋友是谁？					!
-2-19	Whose cup is this?	这个杯子是谁的？					!
-2-20	Who is he?	他是谁？					!
-2-21	Is it her?	是她吗？					!
-2-22	This cup isn't yours, it's mine	这个杯子不是你的，它是我的					!
-2-23	Who are they? Are they your friends?	他们是谁？是你的朋友吗？					!
-2-24	Whose friend is that?	那是谁的朋友？					!
-2-25	This cup isn't theirs	这个杯子不是她们的					!
-3-1	I have friends	我有朋友					!
-3-2	Who has the cup?	谁有杯子？					!
-3-3	That is a mobile phone	那是手机					!
-3-4	Do you have a mobile phone?	你有手机吗？					!
-3-5	That mobile phone is mine	那个手机是我的					!
-3-6	He doesn't have friends	他没有朋友					!
-3-7	Whose mobile phone is this?	这是谁的手机？					!
-3-8	Who doesn't have a mobile phone?	谁没有手机？					!
-3-9	This is an apple	这是苹果					!
-3-10	That apple isn't ours	那个苹果不是我们的					!
-3-11	Their friends don't have any apples	他们的朋友没有苹果					!
-3-12	One	一					!
-3-13	One apple; An apple	一个苹果					!
-3-14	I have one cup; I have a cup	我有一个杯子					!
-3-15	Two apples	两个苹果					!
-3-16	I have two friends	我有两个朋友					!
-3-17	My friend has two mobile phones	我的朋友有两个手机					!
-3-18	He has two friends who don't have mobile phones	他有两个没有手机的朋友					!
-3-19	The two of us	我们两个					!
-3-20	This apple is mine, whose are those two?	这个苹果是我的，那两个是谁的？					!
-3-21	I have no apples; I don't have an apple	我没苹果					!
-3-22	This is yours. Is it? Yes (it is)	这个是你的。是吗？是					!
-3-23	The two of them don't have my cup	他们两个没有我的杯子					!
-3-24	Who has my phone?	谁有我的手机？					!
-3-25	Are these two apples yours? Yes, they're ours	这两个苹果是你们的吗？是，是我们的					!
-4-1	One apple, two apples, three apples	一个苹果，两个苹果，三个苹果					!
-4-2	Those three cups aren't yours	那三个杯子不是你们的					!
-4-3	The three of them are friends	他们三个是朋友					!
-4-4	These three aren't ours	这三个不是我们的					!
-4-5	Do you have a phone? Yes (I have)	你有手机吗？有					!
-4-6	Does she have yours? No (she hasn't)	她有你的吗？没有					!
-4-7	I'm in Beijing (I'm at Beijing)	我在北京					!
-4-8	I'm not in Shanghai	我不在上海					!
-4-9	My friend is in Shanghai	我的朋友在上海					!
-4-10	She isn't in Beijing	她不在北京					!
-4-11	Are you there? Yes	你在吗？在					!
-4-12	I have two friends from Shanghai	我有两个上海的朋友					!
-4-13	Are they there? No, they're not	他们在吗？不在，他们不在					!
-4-14	Who is there?; Who is present?	谁在？					!
-4-15	Beijing is in China	北京在中国					!
-4-16	Is Shanghai in China? Yes, Shanghai is in China	上海在中国吗？在，上海在国中					!
-4-17	This is a Chinese phone	这是中国的手机					!
-4-18	Who is this person?	这个人是谁？					!
-4-19	Is she Chinese? Yes	她是中国人吗？是					!
-4-20	Is your friend from Beijing?; Is your friend a Beijinger?	你的朋友是北京人吗？					!
-4-21	Who is from Shanghai?; Who is Shanghainese?	谁是上海人？					!
-4-22	Who is that person?	那个人是谁？					!
-4-23	Your cup isn't here (isn't present)	你的杯子不在					!
-4-24	I'm not in China	我不在中国					!
-4-25	That person is Chinese	那个人是中国的					!
-5-1	The three of them are all Chinese	他们三个都是中国人					!
-5-2	Those two people are both my friends	那两个人都是我的朋友					!
-5-3	These three apples all belong to that Beijinger	这三个苹果都是那个北京人的					!
-5-4	My friends are all in China	我的朋友都在中国					!
-5-5	My friends aren't all in China	我的朋友不都在中国					!
-5-6	We are all human; We are all people	我们都是人					!
-5-7	None of them are here (they all aren't present)	他们都不在					!
-5-8	None of my cups are here	我的杯子都不在					!
-5-9	Where is Beijing? Beijing is in China	北京在哪儿？北京在中国					!
-5-10	Where are you?	你在哪儿？					!
-5-11	Where are you?	你在哪里？					!
-5-12	Where is this?	这是哪儿？					!
-5-13	Where is she from? She is a Beijinger	她是哪里的人？她是北京人					!
-5-14	Where is your friend from?	你的朋友是哪里的？					!
-5-15	Where are they from? Are they from Shanghai?	他们是哪儿的？是上海的吗？					!
-5-16	I'm at home	我在家					!
-5-17	My home is in Beijing	我的家在北京					!
-5-18	Beijing is my home	北京是我的家					!
-5-19	Where is your home?	你的家在哪儿？					!
-5-20	My phone is at home	我的手机在家					!
-5-21	Where are you? At home?	你在哪儿？在家吗？					!
-5-22	Who is at home?	谁在家？					!
-5-23	Are your family at home?	你的家人在家吗？					!
-5-24	My family are in China	我的家人在中国					!
-5-25	My family are Beijingers	我的家人是北京人					!
-6-1	Your phone is here	你的手机在这儿					!
-6-2	Your phone is here	你的手机在这里					!
-6-3	My family are all here	我的家人都在这儿					!
-6-4	My two cups are both at his house	我的两个杯子都在他家					!
-6-5	Where is he? He's there (over there)	他在哪儿？他在那儿					!
-6-6	My family are all there (at that place)	我的家人都在那里					
-6-7	He isn't in China, he's here	他不在中国，他在这儿					
-6-8	Where is my phone? It isn't here	我的手机在哪儿？它不在这儿					
-6-9	She doesn't have family there	她在那儿没有家人					
-6-10	This is my mother	这是我妈妈					
-6-11	That is my father	那是我爸爸					
-6-12	Who is your mother's friend?	你妈妈的朋友是谁？					
-6-13	Who's at home?	谁在家？					
-6-14	Is he your father?	他是你爸爸吗？					
-6-15	Is he your father?	他是不是你爸爸？					
-6-16	Is dad at home?	爸爸在家吗？					
-6-17	Is dad at home?	爸爸在不在家？					
-6-18	Does your mother have a mobile phone?	你妈妈有手机吗？					
-6-19	Does your mother have a mobile phone?	你妈妈有没有手机？					
-6-20	Is this cup yours?	这个杯子是不是你的？					
-6-21	Is your friend Chinese?	你的朋友是不是中国人？					
-6-22	Is there anyone here? (Does here have people?)	这里有没有人？					
-6-23	Is there anyone at home?	有没有人在家？					
-6-24	Are those two friends of mine there?	那儿有没有我那两个朋友？					
-6-25	Are they all not at home? (Are none of them at home?)	他们是不是都不在家？					
-7-1	What is this?	这是什么？					
-7-2	What is that?	那个是什么？					
-7-3	What phone is that?	那是什么手机？					
-7-4	You aren't my friend. What?	你不是我的朋友。什么？					
-7-5	What does your mother have?	你妈妈有什么？					
-7-6	What is yours?	你的是什么？					
-7-7	What are you?	你是什么？					
-7-8	What is your name?	你的名字是什么？					
-7-9	That isn't a Chinese person's name	那不是中国人的名字					
-7-10	He doesn't have a name	他没名字					
-7-11	What are you called?	你叫什么？					
-7-12	What is your name? (What name are you called)	你叫什么名字？					
-7-13	What is your friend called?	你的朋友叫什么名字？					
-7-14	People all have names	人都有名字					
-7-15	What name does your mother call you?	你妈妈叫你什么名字？					
-7-16	Hello, my name is Zhang Wei (I'm called Zhang Wei)	你好，我叫张伟					
-7-17	Hello, this is my friend, his name is Zhang Wei	你好，这是我的朋友，他的名字叫张伟					
-7-18	Hello, is this your phone?	你好，这是不是你的手机？					
-7-19	My parents don't call me that name	我爸爸妈妈不叫我那个名字					
-7-20	I like your name	我喜欢你的名字					
-7-21	I like Beijing	我喜欢北京					
-7-22	My family don't like my friends	我家人不喜欢我的朋友					
-7-23	What do you like?	你喜欢什么？					
-7-24	I don't like my name	我不喜欢我的名字					
-7-25	Zhang Wei doesn't like it here	张伟不喜欢这里					
-8-1	Which one do you like?	你喜欢哪个？					
-8-2	Which one is yours?	哪个是你的？					
-8-3	Which three?	哪三个？					
-8-4	Which cup do you like?	你喜欢哪个杯子？					
-8-5	I don't like him. Then who do you like?	我不喜欢他。那你喜欢谁？					
-8-6	My mother doesn’t call me that name. Then what does she call you?	我妈妈不叫我那个名字。那她叫你什么？					
-8-7	He isn't my friend. Then who is he?	他不是我的朋友。那他是谁？					
-8-8	Which one is your name?	哪一个是你的名字？					
-8-9	Which one is Zhang Wei?	哪个是张伟？					
-8-10	They are both called Zhang Wei	他们都叫张伟					
-8-11	Which one is your home?	你家是哪一个？					
-8-12	Where is London?	伦敦在哪儿？					
-8-13	London is in the UK	伦敦在英国					
-8-14	There is a friend of mine in London	在伦敦有我的一个朋友					
-8-15	He is British	他是英国人					
-8-16	Which one is British?	哪个是英国的？					
-8-17	What is that Londoner called?	那个伦敦人叫什么名字？					
-8-18	I don't have a phone in Britain	我在英国没有手机					
-8-19	My friend in London isn't called Zhang Wei	我在伦敦的朋友不叫张伟					
-8-20	He says he isn't in China	他说他不在中国					
-8-21	My dad says he likes London	我爸爸说他喜欢伦敦					
-8-22	What did you say?	你说什么？					
-8-23	Who said I'm not here?	谁说我不在？					
-8-24	She said her mother is British	她说她妈妈是英国人					
-8-25	My family all say London is our home	我的家人都说伦敦是我们的家					
-9-1	British people speak English	英国人说英语					
-9-2	Do you like English?	你喜欢英语吗？					
-9-3	They are speaking English	她们在说英语					
-9-4	What are you two saying?; What are you two talking about?	你们两个在说什么？					
-9-5	Where is he? He's over there speaking English	他在哪儿？他在那里说英语					
-9-6	I didn't say	我没有说					
-9-7	I don't speak English at home	我在家不说英语					
-9-8	I wasn't at home	我没有在家					
-9-9	I didn’t say you are my friend	我没说你是我的朋友					
-9-10	I wasn't speaking English	我没有在说英语					
-9-11	Chinese people speak Chinese	中国人说汉语					
-9-12	I like speaking Chinese	我喜欢说汉语					
-9-13	I speak Chinese in China, and speak English in Britain	我在中国说汉语，在英国说英语					
-9-14	Can you speak Chinese?	你会说汉语吗？					
-9-15	I can't speak English	我不会说英语					
-9-16	I wasn't speaking Chinese, I can't speak Chinese	我没有在说汉语，我不会说汉语					
-9-17	This person can speak English, that person can speak Chinese	这个人会说英语，那个人会说汉语					
-9-18	None of my family can speak Chinese	我的家人都不会说汉语					
-9-19	Not all Londoners can speak English	伦敦人不都会说英语					
-9-20	My friends aren't all Chinese	我的朋友不都是中国人					
-9-21	My mother is calling me	我妈妈在叫我					
-9-22	I am a British person who can't speak English	我是一个不会说英语的英国人					
-9-23	Can you speak Chinese?	你会不会说汉语？					
-9-24	Do you like speaking Chinese?	你喜不喜欢说汉语？					
-9-25	Can those two both speak Chinese?	那两个人都会说汉语吗？					
-10-1	My home is in the United States	我家在美国					
-10-2	His friends are all Americans	他的朋友都是美国人					
-10-3	British people speak English, Americans also speak English	英国人说英语，美国人也说英语					
-10-4	I can speak English, and can also speak Chinese	我会说英语，也会说汉语					
-10-5	They are also my family	她们也是我的家人					
-10-6	I also like this name	我也喜欢这个名字					
-10-7	Those three are also American	那三个也是美国人					
-10-8	Beijing and Shanghai are both in China	北京和上海都在中国					
-10-9	This cup and that cup are both mine	这个杯子和那个杯子都是我的					
-10-10	I can speak both English and Chinese	英语和汉语我都会说					
-10-11	I have a friend who can't speak either English or Chinese	我有一个朋友，英语和汉语都不会说					
-10-12	I study Chinese	我学习汉语					
-10-13	My father is learning English	我爸爸在学习英语					
-10-14	I am learning English and Chinese	我在学习英语和汉语					
-10-15	My American friend is studying Chinese	我的美国朋友在学汉语					
-10-16	I am learning English in the United States	我在美国学习英语					
-10-17	We are studying Chinese in Beijing	我们在北京学习汉语					
-10-18	London isn't in France	伦敦不在法国					
-10-19	Are there any French people here?	这里有法国人吗？					
-10-20	French people speak French	法国人说法语					
-10-21	Chinese, English and French are all languages	汉语，英语和法语都是语言					
-10-22	What languages can you speak? I can speak English and French	你会说什么语言？我会说英语和法语					
-10-23	What language is he speaking? He is speaking French	他在说什么语言？他在说法语					
-10-24	French is also a language that I can speak	法语也是我会说的语言					
-10-25	What language are you studying?	你在学什么语言？					
-E1-1	You didn't say you are from Beijing	你没说你是北京人					
-E1-2	My family all like apples	我的家人都喜欢苹果					
-E1-3	He has two names	他有两个名字					
-E1-4	Where is your friend? He's not here	你的朋友在哪儿？他不在					
-E1-5	I don't like that person	我不喜欢那个人					
-E1-6	None of my friends can speak Chinese	我的朋友都不会说汉语					
-E1-7	Do you like my dad's phone?	你喜不喜欢我爸爸的手机？					
-E1-8	That cup isn't mine. Then whose is it?	那个杯子不是我的。那它是谁的？					
-E1-9	I wasn't in Shanghai, I was in Beijing	我没有在上海，我在北京					
-E1-10	Are they there? None of them are there	他们在不在？他们都不在					
-E1-11	Where are you? I'm at home studying	你在哪儿？我在家学习					
-E1-12	Hello, are these three yours?	你好，这三个是不是你的？					
-E1-13	Who were you speaking French with?	你和谁说法语？					
-E1-14	Me and Zhang Wei are both from Shanghai	我和张伟都是上海人					
-E1-15	What are you studying?	你们在学习什么？					
-E1-16	Here there is a Chinese person, a British person, and two Americans	这里有一个中国人，一个英国人，和两个美国人					
-E1-17	Your mother is calling you	你妈妈在叫你					
-E1-18	I don't like her family	我不喜欢她的家人					
-E1-19	Which language are you learning?	你在学哪个语言？					
-E1-20	He is a French person studying Chinese in Beijing	他是一个在北京学习汉语的法国人					
-E1-21	That's not one person, it's two people	那不是一个人，是两个人					
-E1-22	What language is this?	这是什么语言？					
-E1-23	I can speak two languages. Which two languages?	我会说两个语言。是哪两个语言？					
-E1-24	Hello, can anyone here speak Chinese? Yes, that person can	你好，这里有没有人会说汉语？有，那个人会					
-E1-25	I also don't like London (I don't like London either)	我也不喜欢伦敦					
-11-1	I like studying languages	我喜欢学习语言					
-11-2	What is your French friend called?	你的法国朋友叫什么名字？					
-11-3	What are you studying?	你在学习什么？					
-11-4	I am speaking Chinese	我在说汉语					
-11-5	The language Americans speak is English	美国人说的语言是英语					
-11-6	What language do the people here speak	这里的人说什么语言？					
-11-7	I am studying Chinese. My family are also studying (it)	我在学汉语。我的家人也在学					
-11-8	I didn't speak French in France	我在法国没有说法语					
-11-9	I don't have any apples, and neither does my French friend	我没有苹果，我的法国朋友也没有					
-11-10	I can't speak French, but I can speak English	我不会说法语，但是我会说英语					
-11-11	I don't have any apples, but my Chinese friend has	我没有苹果，但是我的中国朋友有					
-11-12	They are in China, but they can't speak Chinese	他们在中国，但是他们不会说汉语					
-11-13	My mother didn't study Chinese, but she can speak it	我妈妈没有学习汉语，但她会说					
-11-14	I like you, but I don't like your friends	我喜欢你，但我不喜欢你的朋友					
-11-15	"Zhang Wei" is a Chinese person's name	"张伟"是中国人的名字					
-11-16	I have three apples, which one do you want?	我有三个苹果，你要哪一个？					
-11-17	I want this one, but don't want these two	我要这个，但这两个我不要					
-11-18	What do you want?	你要什么？					
-11-19	My family want me to study French	我家人要我学习法语					
-11-20	I don't want to study languages	我不要学习语言					
-11-21	I don't want any of your cups	你的杯子我都不要					
-11-22	I want both of these	这两个我都要					
-11-23	Do you want this apple? Yes	你要不要这个苹果？要					
-11-24	I want your phone	我要你的手机					
-11-25	Is there anyone here?	这儿有人吗？					
-12-1	Do you want to go to Shanghai?	你要不要去上海？					
-12-2	I won't go; I'm not going	我不去					
-12-3	Who wants to go to my home?	谁要去我家？					
-12-4	Will you go to Beijing?; Are you going to Beijing?	你去不去北京？					
-12-5	I'm an American that wants to go to China	我是一个要去中国的美国人					
-12-6	I want to go, but I can't speak the language there	我要去，但是我不会说那儿的语言					
-12-7	Where are you going?	你去哪儿？					
-12-8	My mother said "don't go"	我妈妈说"不要去"					
-12-9	Don't learn English	不要学习英语					
-12-10	My father says don't speak Chinese at home	我爸爸说不要在家说汉语					
-12-11	Do you want this one or that one?	你要这个还是那个？					
-12-12	Is he British or American?	他是英国人还是美国人？					
-12-13	Do you want to go to Beijing or Shanghai?	你要去北京还是上海？					
-12-14	Of these two apples, which one do you want? I want them both	这两个苹果，你要哪一个？我都要					
-12-15	What do you want to study? I want to study everything	你要学习什么？我什么都要学习					
-12-16	Where are you going? I'm not going anywhere	你去哪儿？我哪儿都不去					
-12-17	I want all of them	我哪个都要					
-12-18	I don't want anything	我什么都不要					
-12-19	I want everything	我什么都要					
-12-20	I don't want anything	我什么也不要					
-12-21	None of the people here can speak French	这里的人谁也不会说法语					
-12-22	Are you her friends or her family?	你们是她的朋友还是她家人？					
-12-23	My phone can't do anything	我的手机什么都不会					
-12-24	You are nothing	你什么都不是					
-12-25	Will you go or will I go?	你去还是我去？					
-13-1	I want to eat an apple	我要吃苹果					
-13-2	What are you eating?	你在吃什么？					
-13-3	What do you like to eat?	你喜欢吃什么？					
-13-4	Do you want to eat this apple?	你要不要吃这个苹果？					
-13-5	I like to eat chocolate	我喜欢吃巧克力					
-13-6	Do you want to eat an apple or chocolate?	你要吃苹果还是巧克力？					
-13-7	What is chocolate?	巧克力是什么？					
-13-8	He says he wants to eat French chocolate	他说他要吃法国巧克力					
-13-9	My phone is good	我的手机好					
-13-10	His Chinese is bad (not good)	他的汉语不好					
-13-11	You are a good person	你是好人					
-13-12	These three cups are all bad, I don't want them	这三个杯子都不好，我不要它们					
-13-13	He is a bad friend	他是不好的朋友					
-13-14	Chocolate is tasty (good to eat)	巧克力好吃					
-13-15	I like tasty apples, I don't like bad tasting apples	我喜欢好吃的苹果，我不喜欢不好吃的苹果					
-13-16	Is chocolate tasty?; Does chocolate taste good?	巧克力好不好吃？					
-13-17	Do you think chocolate tastes good?	你觉得巧克力好吃吗？					
-13-18	I think she is American	我觉得她是美国人					
-13-19	I think you shouldn't go	我觉得你不要去					
-13-20	I want to eat chocolate. OK!	我要吃巧克力。好的！					
-13-21	Don't go, OK?	不要去，好不好？					
-13-22	I want to go to Beijing. OK, I'll go too	我要去北京。好的，我也去					
-13-23	Do you think my English is good?	你觉得我的英语好不好？					
-13-24	Do you think my chocolate is tasty? Yes! (it's good)	你觉得我的巧克力好不好吃？好吃！					
-13-25	Is there anyone that thinks chocolate tastes bad?	有没有人觉得巧克力不好吃？					
-14-1	I'll go to your home, OK?	我去你家，好吗？					
-14-2	Don't go to Shanghai, OK?	你不要去上海，好吗？					
-14-3	This is a good friend of mine (my good friend)	这是我的好朋友					
-14-4	I think this is tasty. What do you think?	我觉得这个好吃。你觉得呢？					
-14-5	My name is Zhang Wei, and you? (what are you called?)	我叫张伟，你呢？					
-14-6	I like Zhang Wei's friend, who do you like?	我喜欢张伟的朋友，你喜欢谁呢？					
-14-7	I want to eat this one, and you?	我要吃这个，你呢？					
-14-8	We won't go, what about her?	我们不去，她呢？					
-14-9	This is mine, this is yours. What about that one?	这个是我的，这个是你的。那个呢？					
-14-10	I think it's bad, what do you think?	我觉得它不好，你觉得呢？					
-14-11	Chocolate is very tasty	巧克力很好吃					
-14-12	I think your Chinese is very good. I also think so	我觉得你的汉语很好。我也觉得					
-14-13	Is your friend tall?	你的朋友高吗？					
-14-14	Do you think British people are tall?	你觉得英国人高不高？					
-14-15	You are very tall; You are tall	你很高					
-14-16	I think your French is very good	我觉得你的法语很好					
-14-17	His family are all very tall	他的家人都很高					
-14-18	He's a good person, but he isn't very tall	他是好人，但他不是很高					
-14-19	The people here are all not tall; None of the people here are tall	这里的人都不高					
-14-20	I am not as tall as you (I don't have your height)	我没有你高					
-14-21	Apples don't taste as good as chocolate	苹果没有巧克力好吃					
-14-22	I think my Chinese isn't as good as yours	我觉得我的汉语没有你的好					
-14-23	Your father isn't as tall as your mother	你爸爸没有你妈妈高					
-14-24	Isn't he very tall?	他不是很高吗？					
-14-25	Isn't their Chinese very good? (I thought their Chinese was good)	她们的汉语不是很好吗？					
-15-1	She is still at home	她还在家					
-15-2	We are still eating	我们还在吃					
-15-3	We are still eating	我们还是在吃					
-15-4	He still can't speak English	他还是不会说英语					
-15-5	Can you speak Chinese? I'm still learning	你会说汉语吗？我还在学					
-15-6	I didn't eat your apple; I haven't eaten your apple	我没有吃你的苹果					
-15-7	I still haven't eaten	我还没吃					
-15-8	I have studied Chinese before	我学过汉语					
-15-9	I still haven't been to China	我还没去过中国					
-15-10	I haven't eaten chocolate; I haven't had chocolate before	我没吃过巧克力					
-15-11	I haven't been to Beijing	我没去过北京					
-15-12	In China I still haven't spoken Chinese, I've always been speaking English	我在中国还没说汉语，都在说英语					
-15-13	I once liked her; I used to like her	我喜欢过她					
-15-14	I haven't called him "father"; I have never called him "father"	我没有叫过他"爸爸"					
-15-15	You have never been anywhere	你哪儿都没去过					
-15-16	I didn't say he was (very) tall	我没有说他很高					
-15-17	He says he really likes London, but he has never been	他说他很喜欢伦敦，但是他没去过					
-15-18	Where are you now?	你现在在哪儿？					
-15-19	Do you think he's at home now?	你觉得他现在在不在家？					
-15-20	He is very tall now; He's now really tall	他现在很高					
-15-21	He currently is still studying	他现在还在学习					
-15-22	I'm going to your house now	我现在去你家					
-15-23	I haven't been to either Beijing or Shanghai. Me neither	北京和上海我都没去过。我也是					
-15-24	What language is he speaking now?	他现在说的是什么语言？					
-15-25	Do you still have that cup?	你还有那个杯子吗？					
-16-1	He isn't here today	他今天不在这里					
-16-2	I want to eat chocolate today	我今天要吃巧克力					
-16-3	Today I study Chinese, tomorrow I will study French	我今天学习汉语，明天学习法语					
-16-4	Did he say we go today or go tomorrow?	他说我们今天去还是明天去？					
-16-5	I leave today	我今天走					
-16-6	Is he still in Beijing? Yes, he hasn't left yet	他还在北京吗？是，他还没走					
-16-7	Does your friend leave today or tomorrow?	你的朋友今天走还是明天走？					
-16-8	Do you want to leave?	你是不是要走？					
-16-9	When will you leave?	你什么时候走？					
-16-10	When will they leave tomorrow?	他们明天什么时候走？					
-16-11	I have been to the United States. When?	我去过美国。什么时候？					
-16-12	He will come here tomorrow	他明天要来这儿					
-16-13	Will you come?	你来不来？					
-16-14	When will you come?	你什么时候来？					
-16-15	Who will come tomorrow?	谁明天来？					
-16-16	They came to my house today to study English	他们今天来我家学英语					
-16-17	When will they come, and when will they leave?	他们什么时候来，什么时候走？					
-16-18	Today not a single person came	今天一个人都没来					
-16-19	He will leave tomorrow, what about you?	他明天走，你呢？					
-16-20	They all haven’t come yet; None of them have come yet	他们都还没来					
-16-21	His family are also very tall, aren't they?	他的家人也很高，是不是？					
-16-22	Will your friend come today or tomorrow?	你的朋友今天来还是明天来？					
-16-23	He still won’t leave	他还不走					
-16-24	When did you learn your Chinese?	你的汉语是什么时候学习的？					
-16-25	She is in Beijing, but her friend isn't there	她在北京，但她的朋友不在					
-17-1	When studying Chinese, don’t speak English	学习汉语的时候，不要说英语					
-17-2	When he came his friend wasn’t there	他来的时候，他的朋友不在					
-17-3	When? When we were eating chocolate	什么时候？我们吃巧克力的时候					
-17-4	At that time I couldn't speak Chinese	我那时候不会说汉语					
-17-5	At that time he still hadn't been to China	他那个时候还没去过中国					
-17-6	When will you arrive?	你什么时候到？					
-17-7	I’m currently still in Shanghai, I’ll arrive in Beijing tomorrow	我现在还在上海，明天到北京					
-17-8	When I arrived there wasn't a single person there	我到的时候一个人都没有					
-17-9	I arrive today and leave tomorrow	我今天到，明天走					
-17-10	When will you arrive home? 3 o’clock	你什么时候到家？三点					
-17-11	I will leave at 1 o’clock and arrive home at 2 o'clock	我一点走，两点到家					
-17-12	They were still all here at 2 o’clock	他们两点都还在这儿					
-17-13	We were studying Chinese from 1 o’clock to 3 o’clock	我们一点到三点在学习汉语					
-17-14	I wasn't at home from 2 o’clock to 3 o’clock	我两点到三点没有在家					
-17-15	What time is it now? 3 o’clock	现在几点？三点					
-17-16	What time will you leave?	你们几点走？					
-17-17	When I was in China I didn't eat apples	我在中国的时候没吃苹果					
-17-18	What time was it when they left?	他们走的时候是几点？					
-17-19	How many apples do you have?	你有几个苹果？					
-17-20	How many people will go tomorrow?	明天几个人去？					
-17-21	When will you arrive tomorrow?	你们明天几点到？					
-17-22	Tomorrow I will go to Beijing with a few friends	我明天和几个朋友去北京					
-17-23	A few people haven’t come yet	有几个人没来					
-17-24	Tomorrow I’ll go to your house with a few friends	明天我和几个朋友去你家					
-17-25	How many people do you think there are?	你觉得有几个人？					
-18-1	Where were you yesterday?	你昨天在哪儿？					
-18-2	I didn't study yesterday	我昨天没有学习					
-18-3	At that time I couldn't speak Chinese, but now I can	那个时候我不会说汉语，但现在我会了					
-18-4	He wasn’t here at two o’clock, but he’s here now	他两点不在，但现在他在了					
-18-5	I’ve arrived	我到了					
-18-6	Have you eaten? Yes	你吃了吗？吃了					
-18-7	Have they left? Not yet	他们走了吗？还没走					
-18-8	I don't like him anymore	我不喜欢他了					
-18-9	Is she at home? No, she left	她在家吗？不在，她走了					
-18-10	Yesterday I thought your phone was good, now I think it's bad	昨天我觉得你的手机很好，现在觉得它不好了					
-18-11	Have your family arrived? My mother has arrived, but my father still hasn’t	你的家人到了吗？我妈妈到了，但我爸爸还没到					
-18-12	Those (few) people have all left	那几个人都走了					
-18-13	Their chocolate now tastes bad	他们的巧克力现在不好吃了					
-18-14	He now isn’t called Zhang Wei (anymore)	他现在不叫张伟了					
-18-15	We are no longer friends	我们不是朋友了					
-18-16	Is your mother better?	你妈妈好了吗？					
-18-17	Yesterday there were three people, today there are four people	昨天有三个人，现在有四个人了					
-18-18	What time will you eat?	你们几点吃饭？					
-18-19	Have you eaten?	你吃饭了吗？					
-18-20	They are still eating	他们还在吃饭					
-18-21	The four of them will come to my house tomorrow to eat, will you come?	他们四个明天来我家吃饭，你来不来？					
-18-22	She isn’t here, she went to eat	她不在了，她去吃饭					
-18-23	My apples are all gone	我的苹果都没了					
-18-24	When I was in France I could speak French, now I can’t	我在法国的时候会说法语，现在不会了					
-18-25	Tomorrow when we are eating don’t speak English	明天吃饭的时候不要说英语					
-19-1	What does your father do?	你爸爸做什么？					
-19-2	What are you doing?	你在做什么？					
-19-3	When we were eating what were you doing?	我们吃饭的时候你们在做什么？					
-19-4	I like cooking	我喜欢做饭					
-19-5	The food you cook is very tasty	你做的饭很好吃					
-19-6	Can you cook?	你会做饭吗？					
-19-7	While I was still cooking they all came	我还在做饭的时候他们都来了					
-19-8	What job do you do?	你做什么工作？					
-19-9	I have to work tomorrow	我明天要工作					
-19-10	I think my job is very good	我觉得我的工作很好					
-19-11	I don't do that job anymore	我不做那个工作了					
-19-12	His father doesn’t have a job	他爸爸没有工作					
-19-13	Did you work yesterday?	你昨天工作了吗？					
-19-14	When working we speak English	我们工作的时候说英语					
-19-15	What job do you do? I am a teacher	你做什么工作？我是老师					
-19-16	I am an English teacher	我是英语老师					
-19-17	Is your teacher good?	你们老师好吗？					
-19-18	Is your French teacher tall? He's not very tall	你的法语老师高不高？他不是很高					
-19-19	Today the teacher didn’t come	今天老师没来					
-19-20	I am a Chinese teacher, I teach Chinese	我是汉语老师，我教汉语					
-19-21	What did the teacher teach you today?	今天老师教你们什么？					
-19-22	Who taught you to cook?	谁教你做饭？					
-19-23	I am an English teacher, teaching English is my job	我是英语老师，教英语是我的工作					
-19-24	That teacher can't teach English	那个老师不会教英语					
-19-25	Our Chinese teacher has gone to Shanghai, she no longer teaches us	我们汉语老师去上海，她不教我们了					
-20-1	Were there many people yesterday?	昨天人多吗？					
-20-2	Our teacher has taught us a lot	我们的老师教我们很多					
-20-3	I ate a lot today	我今天吃了很多					
-20-4	He doesn’t have many friends	他的朋友不多					
-20-5	There aren't many good teachers	好老师不多					
-20-6	He has done many jobs	他做过很多工作					
-20-7	Do you think Chinese is hard?	你觉得汉语难吗？					
-20-8	Do you think cooking is difficult?	你觉得做饭难不难？					
-20-9	His job is very difficult	他的工作很难					
-20-10	My friend says studying Chinese isn’t hard	我的朋友说学习中文不难					
-20-11	Our teacher says Chinese is very difficult to learn	我们老师说中文很难学					
-20-12	The teacher said we are very difficult to teach	老师说我们很难教					
-20-13	Chocolate is very difficult to make	巧克力很难做					
-20-14	The food my mother cooks tastes really bad	我妈妈做的饭很难吃					
-20-15	Who said chocolate tastes bad?	谁说巧克力难吃？					
-20-16	I am a student, I study Chinese	我是学生，我学习中文					
-20-17	How many students do you teach now?	你现在教几个学生？					
-20-18	Four teachers is too many	四个老师太多了					
-20-19	Do you think Chinese is very difficult to learn? I think it isn't too difficult	你觉得中文很难学吗？我觉得不太难					
-20-20	That’s great!; Fantastic!	太好了！					
-20-21	Yesterday there were too many students	昨天学生太多了					
-20-22	You are too tall; You are very tall	你太高了					
-20-23	This student’s English is amazing!	这个学生的英语太好了！					
-20-24	Lots of students say that teacher is bad	很多学生说那个老师不好					
-20-25	The teacher's English isn't as good as that student's	老师的英语没有那个学生的好					
-E2-1	When have you been to my house?	你们什么时候去过我家？					
-E2-2	Do you still like me?	你还喜欢我吗？					
-E2-3	I cooked, but nobody came	我做饭了，但没有人来					
-E2-4	While eating he said he will go to the United States to work	吃饭的时候他说他要去美国工作					
-E2-5	Don't come tomorrow, OK?	你明天不要来，好不好？					
-E2-6	She said she would leave, but she is still here	她说她要走，但她还在					
-E2-7	Those (few) students still haven't arrived	那几个学生还没到					
-E2-8	What did you do yesterday? Yesterday I studied Chinese at home	你昨天做了什么？我昨天在家学习中文					
-E2-9	What is the name of your English teacher?	你们的英语老师叫什么名字？					
-E2-10	Our teacher is very tall	我们老师很高					
-E2-11	Are you still cooking?	你是不是还在做饭？					
-E2-12	He said yesterday he didn't eat anything	他说他昨天什么都没吃					
-E2-13	None of them are good people (not one of them)	没有一个是好人					
-E2-14	Nobody likes the food you cook	没有人喜欢你做的饭					
-E2-15	The teacher hasn't taught us this yet, I can't do it	老师还没教我们这个，我不会					
-E2-16	What did she teach you to do yesterday?	昨天她教你做什么？					
-E2-17	Four people is too many. Then what about three people?	四个人太多了。那三个人呢？					
-E2-18	I think my job is very difficult	我觉得我的工作很难					
-E2-19	I'll leave at 2 o'clock, what about you?	我两点要走，你呢？					
-E2-20	My Chinese isn't very good	我的中文不是很好					
-E2-21	None of my friends are as tall as me	我的朋友都没有我高					
-E2-22	Nobody can teach this	没有人会教这个					
-E2-23	What time is it now in London?	伦敦现在几点？					
-E2-24	The food Zhang Wei cooked was really bad tasting, none of us ate it	张伟做的饭太难吃了，我们都没吃					
-E2-25	Tomorrow two Chinese people will come to my house to eat	明天两个中国人要来我家吃饭					
+1	My keys are lost	我的钥匙丢了					!
+2	I have lost my keys	我把钥匙弄丢了					!
+3	Have you lost your keys?	你的钥匙丢了吗？					!
+4	I think I'm lost	我想我迷路了					!
+5	Are you lost?	你迷路了吗？					!
+6	He is lost	他迷路了					!
+7	This is my favorite toy	这是我最喜欢的玩具					!
+8	My favorite toy is a dinosaur	我最喜欢的玩具是恐龙					!
+9	I am scared	我很害怕					!
+10	Are you scared?	你害怕吗？					!
+11	Don't be scared	别害怕					!
+12	He is scaring me	他在吓唬我					!
+13	He likes to scare me	他喜欢吓唬我					!
+14	Homework scares me	作业让我害怕					!
+15	He scares me	他吓唬我					!
+16	He likes to scare me with cockroaches	他喜欢用蟑螂吓唬我					!
+17	I am scared of cockroaches	我害怕蟑螂					!
+18	Are you scared of cockroaches?	你害怕蟑螂吗？					!
+19	Cockroaches are scary	蟑螂很可怕					!
+20	Cockroaches are too scary	蟑螂太可怕了					!
+21	It's dinner time	到晚饭时间了					!
+22	Lucas and Qiqi sit next to each other	卢卡斯和琪琪挨着坐					!
+23	Sit next to your friend	坐在你朋友旁边					!
+24	Lucas likes to sit next to Tony	卢卡斯喜欢坐在托尼旁边					!
+25	I beg your pardon?	你什么意思					!
+26	Excuse me?	你什么意思？					!
+27	Good night	晚安					!
+28	It's time for bed	该睡觉了					!
+29	Go to bed	去睡觉吧					!
+30	I should go to bed	我应该去睡觉了					!
+31	Cola is my favorite drink	可乐是我最喜欢的饮料					!
+32	Throw the ball	扔球					!
+33	Catch the ball	接球					!
+34	Throw the ball to me	把球扔给我					!
+35	The ball is falling down	球掉下来了					!
+36	I'm going to the toilet	我要去厕所					!
+37	I'm going to bed	我要去睡觉了					!
+38	I'm going to throw the ball	我要扔球了					!
+39	I'm going to throw the ball, catch it	我要扔球了，接住					!
+40	My favorite game is draughts	我最喜欢的游戏是跳棋					!
+41	I win!	我赢了！					!
+42	Who won?	谁赢了？					!
+43	Did you win the game?	你赢了比赛吗？					!
+44	Well done	做得好					!
+45	Goodluck	祝你好运					!
+46	Better luck next time	下次好运					!
+47	What's the matter?	怎么了？					!
+48	What's the matter with you?	你怎么了？					!
+49	This is my book	这是我的书					!
+50	This book is for me	这是我的书					!
+51	What is this?	这是什么？					!
+52	What is that?	那是什么？					!
+53	What is a baloon?	什么是气球？					!
+54	Who is a doctor?	谁是医生？					!
+55	Who is a detective?	谁是侦探？					!
+56	School is important	学校很重要					!
+57	I'm good at drawing	我擅长画画					!
+58	I'm not good at fighting	我不擅长打架					!
+59	I'm good at finding things	我擅长找东西					!
+60	Can you help me?	你能帮我吗？					!
+61	Can you help me talk to him?	你能帮我跟他说吗？					!
+62	I will help you talk to her	我会帮你跟她说的					!
+63	I will help you find the book	我会帮你找到那本书					!
+64	Maybe I should go	也许我该走了					!
+65	Maybe he is inside	也许他在里面					!
+66	Can I ask you a question?	我能问你一个问题吗？					!
+67	Do you have a question?	你有问题吗？					!
+68	Feel free to ask questions	尽管提问					!
+69	English is very simple	英语很简单					!
+70	English is very easy	英语很容易					!
+71	A book	一本书					!
+72	Some books	一些书					!
+73	Ask me a simple question	问我一个简单的问题					!
+74	Ask me some simple questions	问我一些简单的问题					!
+75	Where am I?	我在哪里？					!
+76	Where are they?	他们在哪里？					!
+77	Where is he?	他在哪里？					!
+78	I know where it is	我知道它在哪里					!
+79	I don't know where he is	我不知道他在哪里					!
+80	Try and guess my age	猜猜我的年龄					!
+81	It might be outside	它可能在外面					!
+82	My keys might be in the office	我的钥匙可能在办公室里					!
+83	I always drink coffee in the morning	我早上总是喝咖啡					!
+84	They always fight	他们总是打架					!
+85	He is not with me	他没和我在一起					!
+86	My phone is always with me	我的手机一直带在身边					!
+87	The keys are in the bucket	钥匙在桶里					!
+88	The keys are not in the room	钥匙不在房间里					!
+89	Let's try 	我们试试吧					!
+90	Let's try this one	我们试试这个吧					!
+91	Let's try again	我们再试一次吧					!
+92	English is very hard to learn	英语很难学					!
+93	My keys aren't anywhere	我的钥匙哪儿也找不到					!
+94	We can go to Paris	我们可以去巴黎					!
+95	We can go anywhere you want	我们可以去任何你想去的地方					!
+96	Throw the ball in the air	把球扔到空中					!
+97	Catch the ball when it falls	球落下来时接住它					!
+98	I love to drink water	我喜欢喝水					!
+99	I do love to drink water	我真的很喜欢喝水					!
+100	I wonder what she looks like	我想知道她长什么样					!
+101	I wonder where it is	我想知道它在哪里					!
+102	I wonder what it looks liike	我想知道它长什么样					!
+103	I wonder what it tastes like	我想知道它尝起来什么味道					!
+104	I wonder where he is hiding	我想知道他藏在哪里					!
+105	you are too tall	你太高了					!
+106	the clothes are small	这件衣服小了					!
+107	the clothes are just a bit too small	这件衣服只是稍微有点小					!
+108	what did he do this time?	他这次又做了什么？					!
+109	Here I am!	我在这里！					!
+110	There he is!	他在那里！					!
+111	Here we are!						!
+112	I came here first	我先来这里的					!
+113	I saw him first	我先看到他的					!
+114	Well done Cola. You are a very good dog	干得好，可乐。你是一只非常乖的狗					!
+115	You are a really good man	你真是个好人					!
+116	You are a very good man	你是一个非常好的男人					!
+117	You really are a very good man	你真的是一个非常好的男人					!
+118	I'm back 	我回来了					!
+119	I'm back home	我回家了					!
+120	Guess who's back	猜猜谁回来了					!
+121	I can't wait to be back	我迫不及待想回来					!
+122	I am so happy	我好开心					!
+123	You are so happy	你好开心					!
+124	I am so happy to be back	回来我好开心					!
+125	I found my keys	我找到我的钥匙了					!
+126	I am so happy to have my keys back again	很高兴我的钥匙又回来了					!
+127	This is a good idea	这是个好主意					!
+128	This isn't a good idea	这不是个好主意					!
+129	It is a good idea to study before exams	考试前学习是个好主意					!
+130	It isn't a good idea to drink before driving	开车前喝酒不是个好主意					!
+131	the stone is near the tree	石头在树附近					!
+132	the car is near the house	车在房子附近					!
