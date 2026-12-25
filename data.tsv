@@ -1,4 +1,3 @@
-Order	Sentence	Zhongwen	Vocab	T.Vocab	Note	Part of Speech	Important, don't delete
 1-1	Me	我			Me = 我		!
 1-2	Friend	朋友			Friend = 朋友		!
 1-3	My friend	我的朋友			My = 我的 friend = 朋友		!
@@ -150,7 +149,7 @@ Order	Sentence	Zhongwen	Vocab	T.Vocab	Note	Part of Speech	Important, don't delet
 6-24	Are those two friends of mine there?	那儿有没有我那两个朋友？			Are there = 有没有 those two = 那两个 friends = 朋友 of mine = 我 there = 那儿		!
 6-25	Are they all not at home? (Are none of them at home?)	他们是不是都不在家？			Are = 是不是 they = 他们 all = 都 not at home = 不在家		!
 7-1	What is this?	这是什么？			What = 什么 is = 是 this = 这		!
-7-2	What is that?	那个是什么？			What = 什么 is = 是 that = 那个		!
+7-2	What is that?	那个是什么？	小雪那弟弟小雨 那脸就是搞肿的		What = 什么 is = 是 that = 那个		!
 7-3	What phone is that?	那是什么手机？			What = 什么 phone = 手机 is = 是 that = 那		!
 7-4	You aren't my friend. What?	你不是我的朋友。什么？			You = 你 aren't = 不是 my = 我的 friend = 朋友 What = 什么		!
 7-5	What does your mother have?	你妈妈有什么？			What = 什么 does = (implied) your = 你 mother = 妈妈 have = 有		!
